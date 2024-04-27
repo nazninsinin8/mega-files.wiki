@@ -21,3 +21,4 @@
 * https://www.epfl.ch/education/bachelor/programs/
 * https://www.students.uzh.ch/en.html
 * https://www.unibas.ch/en/Studies/Degree-Programs.html
+* https://www.unibe.ch/studies/programs/bachelor/programs/index_eng.html
