@@ -1,5 +1,5 @@
 *  https://www.ox.ac.
-** https://www.stanford.edu/**
+*  https://www.stanford.edu/
  * https://www.mit.edu/
 *  https://www.harvard.edu/
 *  https://www.cam.ac.uk/
@@ -12,3 +12,10 @@
  * https://www.columbia.edu/
 *  https://www.ucla.edu/
  *  https://www.utoronto.ca/
+* https://www.ubc.ca/
+* https://www.mcgill.ca/undergraduate-admissions/
+* https://future.mcmaster.ca/programs/
+* https://www.queensu.ca/
+* https://www.u-tokyo.ac.jp/en/index.html
+* https://www.nyu.edu/
+* École Polytechnique Fédérale de Lausanne
