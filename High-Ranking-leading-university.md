@@ -18,4 +18,6 @@
 * https://www.queensu.ca/
 * https://www.u-tokyo.ac.jp/en/index.html
 * https://www.nyu.edu/
-* École Polytechnique Fédérale de Lausanne
+* https://www.epfl.ch/education/bachelor/programs/
+* https://www.students.uzh.ch/en.html
+* 
