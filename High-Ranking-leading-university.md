@@ -20,4 +20,4 @@
 * https://www.nyu.edu/
 * https://www.epfl.ch/education/bachelor/programs/
 * https://www.students.uzh.ch/en.html
-* 
+* https://www.unibas.ch/en/Studies/Degree-Programs.html
