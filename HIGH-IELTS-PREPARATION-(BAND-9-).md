@@ -87,16 +87,17 @@ YOUTUBE
 * https://learnenglish.britishcouncil.org/
 * https://learnenglishkids.britishcouncil.org/read-write/magazine
 * https://learnenglishkids.britishcouncil.org/parents/courses/online-english-courses-adults
+* https://learnenglishteens.britishcouncil.org/courses
+
+* https://premierskillsenglish.britishcouncil.org/podcasts
+
 * 
-
-
-
-
-
-
-
-
-
-
-
-
+* https://youtu.be/9T-G6YBvPvY?si=aAZlRmpk4GSXS-0G
+* https://youtu.be/OZTszQG8Hxk?si=YsmR7sDEU3i4eL4I
+* https://youtu.be/7-2-bu38LTA?si=U4cKOhpIe8UOpaHb
+* https://youtu.be/_s1rIKaoAyM?si=Wb0YzUorbYihwjio
+* https://youtu.be/Uh9U96iNt9A?si=8XnuzFFj5552N6qS
+* https://youtu.be/XO2fDhpQHew?si=LJOGqnXtAT0PEA9m
+* https://youtu.be/jQ80fZgwheg?si=I8yqXvO7ZGXPdRZr
+* [
+](https://youtu.be/z-IR48Mb3W0?si=-TKZIG77T92EtF0f)
