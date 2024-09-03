@@ -1,4 +1,4 @@
-* IELTS books (all read) 46 books 
+* IELTS books (all read): 46 books 
 * IELTS  magazines (gift hub )
 * https://gabble.ai/ielts/home
 * Latest IELTS Writing Topics August & September 2024 with answers
@@ -104,4 +104,8 @@ YOUTUBE
 
 * https://youtu.be/2TWkWl3O6nM?si=6WablOJutXfMh4LQ
 * https://youtu.be/RjVAq_X15w8?si=AoSEbyYomOU3GOO-
+* https://youtu.be/-d8sNML3WT8?si=Iq8sl_ulkyObmjo1
+* https://youtu.be/Hoo3ukz3ZHk?si=fsy315nPLo12OEl9
+* https://youtu.be/bXlalGvxkaY?si=zwjEcKX7LUh7SeRm
+* https://youtu.be/Cb9uqlr7b4Q?si=11bQzCmdMPmGdVAf
 * 
