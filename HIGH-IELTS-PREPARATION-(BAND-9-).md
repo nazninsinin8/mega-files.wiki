@@ -108,4 +108,10 @@ YOUTUBE
 * https://youtu.be/Hoo3ukz3ZHk?si=fsy315nPLo12OEl9
 * https://youtu.be/bXlalGvxkaY?si=zwjEcKX7LUh7SeRm
 * https://youtu.be/Cb9uqlr7b4Q?si=11bQzCmdMPmGdVAf
+* https://youtu.be/10XL1CFKzDo?si=Vegrl3H8Dhf5-nXE
+* https://youtu.be/N3G__TEPHUE?si=6flxOR29YXBQhsRM
+* https://youtu.be/6dBhvNE1Q_U?si=A7ypxPchhYaNi31-
+* https://youtu.be/1F5xrvNuSHk?si=BueeNOA7SPkQ54Yy
+* 
+* 
 * 
