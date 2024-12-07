@@ -16,6 +16,12 @@
 * https://thecrashcourse.com/
 * https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts
 * https://www.podcastsinenglish.com/pages1/level0.shtml
+* https://learningenglish.voanews.com/?withmediaplayer=1
+* https://ielts.idp.com/prepare/ielts-test-preparation-video-material
+* https://www.youtube.com/watch?v=cqohx0i9pEA&t=3s
+* https://www.youtube.com/watch?v=cB3DtR5C2oM&list=PLsuhejYkZ347AgyMYBWS4UjQqwJ6OtmYH&index=11
+* https://www.youtube.com/watch?v=wzdG66VK75c
+* NETFLIX
 * 
 * 
 * 
