@@ -27,6 +27,22 @@
 * https://www.youtube.com/watch?v=gdf-t38jdMY&list=LL&index=3&t=14s
 * https://www.youtube.com/watch?v=zyKIkGPz4Xk
 * https://www.youtube.com/watch?v=VrIdHpk0KgM 
+* https://www.youtube.com/watch?v=yGNoa0GKWa0&list=LL&index=5&t=12s
+* https://www.youtube.com/watch?v=37x7oLjYPgM&list=LL&index=6&t=20s
+* https://www.youtube.com/watch?v=Aq72bM4XcDc&list=LL&index=7&t=1394s
+* https://www.youtube.com/watch?v=3UmtD4WZpXY&list=LL&index=9
+* https://www.youtube.com/watch?v=puBw9HLb0gs&list=LL&index=10&t=6s
+* https://www.youtube.com/watch?v=toieW1Gv2dU&list=LL&index=11&t=7s
+* https://www.youtube.com/watch?v=YcmLZArsxeQ&list=LL&index=14&t=7s
+* https://www.youtube.com/watch?v=xtRu_8mBSqo&list=LL&index=16
+* https://www.youtube.com/watch?v=q-79gvYQtF4&list=LL&index=18
+* https://www.youtube.com/watch?v=9K2l8piFzM8&list=LL&index=19
+* [
+](https://www.youtube.com/watch?v=W5sMpTF8MJg&list=LL&index=20)* 
+* https://www.youtube.com/watch?v=vfBqKESThCI&list=LL&index=23
+* https://www.youtube.com/watch?v=88k06a1A_2U
+* https://www.youtube.com/watch?v=ppunAo8ckBc&list=LL&index=25
+* https://www.youtube.com/watch?v=m8IB4BfkcFM&list=LL&index=26
 * 
 * 
 * 
