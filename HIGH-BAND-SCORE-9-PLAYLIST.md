@@ -23,6 +23,12 @@
 * https://www.youtube.com/watch?v=wzdG66VK75c
 * NETFLIX
 * https://www.youtube.com/watch?v=wtMUy_3NGl4&list=LL&index=1&t=340s
+* https://www.youtube.com/watch?v=f0kbL3NPzyo&list=LL&index=2&t=25s
+* https://www.youtube.com/watch?v=gdf-t38jdMY&list=LL&index=3&t=14s
+* https://www.youtube.com/watch?v=zyKIkGPz4Xk
+* https://www.youtube.com/watch?v=VrIdHpk0KgM 
 * 
 * 
+* 
+
 
