@@ -43,6 +43,10 @@
 * https://www.youtube.com/watch?v=88k06a1A_2U
 * https://www.youtube.com/watch?v=ppunAo8ckBc&list=LL&index=25
 * https://www.youtube.com/watch?v=m8IB4BfkcFM&list=LL&index=26
+* https://www.youtube.com/@Speakenglishsmartly
+* https://www.youtube.com/watch?v=nA4a_MbiN6U&list=PLipY9jUzv-J48SpI72uMI59XPar3v7Hc6&index=199
+* 
+* 
 * 
 * 
 * 
