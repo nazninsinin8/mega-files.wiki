@@ -87,9 +87,17 @@
 * *https://www.youtube.com/watch?v=hq8EVbUi0DE&list=LL&index=108
 * https://www.youtube.com/watch?v=Z4imneKN1y4&list=LL&index=118
 * https://www.youtube.com/watch?v=fx4_xduNrFM&list=LL&index=121
-* https://www.youtube.com/watch?v=ZdzLXDzgT4I&list=LL&index=134
 * https://www.youtube.com/watch?v=B6kryr_WIaY&list=LL&index=136
 * https://www.youtube.com/watch?v=WUd4fPhq9QE&list=LL&index=249
 * https://www.youtube.com/@TheDiaryOfACEO
+* https://www.youtube.com/@Ieltsbooks-band9
+* https://www.youtube.com/@Talkenglischpod
+* https://www.youtube.com/@Pronunciationwithemma
+* httpshttps://www.youtube.com/@ieltssharing
+* ://www.youtube.com/watch?v=TLx6aInvyB0
+* https://www.youtube.com/@shadowing_b/videos
+* https://www.youtube.com/@ArnelsEverydayEnglish
+* https://www.youtube.com/watch?v=KDpfN0TA4c4&list=LL * 
+* https://www.youtube.com/@IELTS-PRACTICER
 
 
